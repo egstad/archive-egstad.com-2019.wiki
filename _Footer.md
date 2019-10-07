@@ -1,10 +1,9 @@
+Documentation
 
-Docs
-
-- [Prismic](https://prismic.io/docs)
-- [Nuxt.JS](https://nuxtjs.org/guide)
+- [Prismic Docs](https://prismic.io/docs)
+- [Nuxt.JS Docs](https://nuxtjs.org/guide)
 
 Accounts
 
-- [Prismic](https://egstad.prismic.io)
-- [Netlify](https://app.netlify.com)
+- [Prismic Login](https://egstad.prismic.io)
+- [Netlify Login](https://app.netlify.com)
