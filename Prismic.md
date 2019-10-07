@@ -35,8 +35,6 @@ tag               // slug, repeatable
 
 
 
-
-
 ### Pieces
 
 Individual pieces of work are called... well... "Pieces". 
