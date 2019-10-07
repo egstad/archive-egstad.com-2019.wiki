@@ -1,0 +1,7 @@
+- [Index](./)
+- [Nuxt Configuration](./nuxt)
+  - [Plugins](./nuxt-plugins)
+  - [Modules](./nuxt-modules)
+  - [Mixins](./nuxt-mixins)
+- [Prismic](./prismic)
+- [Netlify](./netlify)
