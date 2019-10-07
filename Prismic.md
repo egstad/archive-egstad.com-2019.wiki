@@ -1,28 +1,72 @@
 # Prismic
 
-[Prismic](https://prismic.io) is a headless CMS that is more or less a Contentful clone, but is less robust and far more cost-effective. All in all, it slaps. The largest pain is getting it up and running, which is why this project exists.
+## Custom Types
 
-Out of the box this repo assumes that you've configured two **Custom Types** within your Prismic repo and have populated them with some content:
+```js
 
-• `home` (single, non-repeatable)
-• `pieces_single` (repeatable)
+// HOME
+homepage          // index, non-repeatable
 
-Want to use other Custom Types - like `pieces` or whatever? That's fine, but I recommend starting off with these two until you get the hang of it. When you get your sea legs and you're ready to add/edit these types, here are few steps:
+// INFO
+information       // index, non-repeatable
 
-## Connect your Prismic account
+// PIECES
+pieces            // index, non-repeatable
+pieces_single     // slug, repeatable
 
-After your Primic account is setup, head over to Settings > API & Security and grab your API Endpoint here. Once you got it, head over to `prismic-config.js` and plug it into your baseUrl.
+// PROJECTS
+projects          // index, non-repeatable
+projects_single   // slug, repeatable
 
-```bash
-export const prismicConfig = {
-  baseUrl: 'ENTER YOUR API ENDPOINT HERE',
-}
+// TAGS
+tag               // slug, repeatable
+
 ```
 
+## Slices
 
-## Adding Prismic Content Types
+### Todo
+- Text - rich texts field
+- Image - srcset with 3 sizes, alt, caption
+- Video - autoplay opt., alt, caption
+- Gallery - repeatable images or videos
+- Slideshow - repeatable images or videos
+- Theme - set bg and fg
 
-1. Edit the `generate` property found in `nuxt.config.js`
-2. Create a template(s) for your new Content Type `pages/pageName.vue`. For the single, non-repeatable types, I recommend using the Home template `./pages/index.vue` as your starter. For repeatable tyeps, I recommend using the Pieces templates as a starter — `./pages/pieces/index.vue` `./pages/pieces/_slug.vue`.
-3. Add/Edit `generatePageData()` found in `prismic-config.js`
-4. Test it out by running 'npm run generate'. Something shit the bed? Hope not!
+
+
+
+
+### Pieces
+
+Individual pieces of work are called... well... "Pieces". 
+
+### Projects
+More or less, projects are case studies. These pages are 
+
+### Tags
+
+```js
+
+// slug, repeatable
+tag
+
+```
+
+### Homepage
+
+```js
+
+// index, non-repeatable
+homepage
+
+```
+
+### Information
+
+```js
+
+// index, non-repeatable
+information
+
+```
