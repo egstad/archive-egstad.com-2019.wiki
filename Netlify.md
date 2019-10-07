@@ -1,3 +1,7 @@
 # Netlify
 
-Out of the box, Netlify has nothing to do with this repo. I know, it's a little misleading. That said, if you intend to continuously deploy your project, Netlify is the easiest tool I've found. To link Prismic to Netlify, simply setup a Build Hook, copy and paste that URL into Prismic's webhooks found under settings. Now every time you push to your repo's `master`, Netlify will rebuild and redeploy your site. 
+[![Netlify Status](https://api.netlify.com/api/v1/badges/57ac0b66-bcdb-47f1-a82c-1a364b1e5f4f/deploy-status)](https://app.netlify.com/sites/egstad/deploys)
+
+Netlify depoloys fresh builds of the sites whenever Primic pages are published, the `master` branch is updated, or a PR is created. Thanks webhooks, you're a total babe.
+
+[Login to Netlify Here](https://app.netlify.com/sites/egstad/overview)
