@@ -1,7 +1,7 @@
----
+**Docs**:
+[Prismic](https://prismic.io/docs)
+[Nuxt.JS](https://nuxtjs.org/guide)
 
-**Live Site**:
-[Nuxtlific](https://nuxtlific.netlify.com)
-
-**Author**: 
-[Egstad](https://egstad.com)
+**Accounts**:
+[Prismic](https://egstad.prismic.io)
+[Netlify](https://app.netlify.com)
