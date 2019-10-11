@@ -26,6 +26,7 @@ tag               // slug, repeatable
 ## Slices
 
 ### Todo
+
 - Text - rich texts field
 - Image - srcset with 3 sizes, alt, caption
 - Video - autoplay opt., alt, caption
