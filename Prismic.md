@@ -27,9 +27,6 @@ tag               // slug, repeatable
 
 ### Todo
 
-- Text - rich texts field
-- Image - srcset with 3 sizes, alt, caption
-- Video - autoplay opt., alt, caption
 - Device Video - autoplay video, choose device type
 - Gallery - repeatable images or videos
 - Slideshow - repeatable images or videos
